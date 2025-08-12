@@ -9,5 +9,14 @@ int main(void) {
   const char currency = '$';
   float total = 0.0f;
 
+  printf("What item(s) would you like to buy: ");
+  fgets(item, sizeof(item), stdin);
+
+  printf("How many would you like to buy: ");
+  scanf("%d", &quantity);
+
+  printf("What is the price of a single unit: ");
+  scanf("%f", &price);
+
   return EXIT_SUCCESS;
 }
